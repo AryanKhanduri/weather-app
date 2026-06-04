@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Weather App</h1>
+
+    <div class="current-weather">
+
+        <h2 id="city">MOHALI</h2>
+
+        <div id="temperature">32°C</div>
+
+        <p id="condition">☀️ Sunny</p>
+
+        <button type="button" id="unit-toggle">°C / °F</button>
+
+    </div>
+
+    <div class="search">
+
+        <form>
+
+            <input
+                type="text"
+                id="search-input"
+                placeholder="Enter city name">
+
+            <button type="submit" id="search-button">
+                Search
+            </button>
+
+        </form>
+
+    </div>
+
+    <div class="other-details">
+
+        <div class="detail-card">
+            <div>💧 Humidity</div>
+            <span id="humidity">60%</span>
+        </div>
+
+        <div class="detail-card">
+            <div>🌬 Wind</div>
+            <span id="wind">10 km/h</span>
+        </div>
+
+        <div class="detail-card">
+            <div>🕒 Time</div>
+            <span id="time">1:00 PM</span>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="weatherapp.js"></script>
+
+</body>
+</html>

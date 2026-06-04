@@ -1,0 +1,156 @@
+body{
+    margin:0;
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:#2196f3;
+
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.container{
+
+    width:500px;
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    box-shadow:0 0 20px rgba(0,0,0,0.2);
+
+    text-align:center;
+}
+
+h1{
+    margin-bottom:20px;
+}
+
+.current-weather{
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+
+    gap:10px;
+}
+
+#city{
+
+    background:#f3f4f6;
+
+    padding:8px 18px;
+
+    border-radius:20px;
+}
+
+#temperature{
+
+    font-size:60px;
+
+    font-weight:bold;
+}
+
+#condition{
+
+    font-size:20px;
+}
+
+#unit-toggle{
+
+    padding:10px 15px;
+
+    border:none;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    background:#111827;
+
+    color:white;
+}
+
+.search{
+
+    margin-top:20px;
+}
+
+form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:10px;
+
+    align-items:center;
+}
+
+#search-input{
+
+    width:250px;
+
+    padding:12px;
+
+    border-radius:10px;
+
+    border:1px solid #ccc;
+}
+
+#search-button{
+
+    padding:12px 20px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#2563eb;
+
+    color:white;
+
+    cursor:pointer;
+}
+
+#search-button:hover{
+
+    background:#1d4ed8;
+}
+
+.other-details{
+
+    margin-top:25px;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:15px;
+}
+
+.detail-card{
+
+    background:#f5f5f5;
+
+    padding:15px;
+
+    border-radius:12px;
+
+    min-width:100px;
+
+    box-shadow:0 2px 6px rgba(0,0,0,0.1);
+}
+
+.detail-card span{
+
+    display:block;
+
+    margin-top:5px;
+
+    font-weight:bold;
+}
